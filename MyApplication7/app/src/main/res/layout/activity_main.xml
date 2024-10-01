@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btn1"
+        android:text="base"
+        android:textSize="30dp"
+        android:layout_centerInParent="true"
+        android:backgroundTint="#FF0"
+        android:textColor="#D9ACF5"
+        android:layout_width="150dp"
+        android:layout_height="150dp"/>
+
+    <Button
+        android:id="@+id/b1"
+        android:text="1"
+        android:layout_toLeftOf="@+id/btn1"
+        android:layout_alignTop="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#DFFFD8"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/b2"
+        android:text="2"
+        android:layout_toLeftOf="@+id/btn1"
+        android:layout_alignBaseline="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#DFFFD8"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b3"
+        android:text="3"
+        android:layout_toLeftOf="@+id/btn1"
+        android:layout_alignBottom="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#DFFFD8"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b4"
+        android:text="4"
+        android:layout_toRightOf="@+id/btn1"
+        android:layout_alignTop="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#B4E4FF"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b5"
+        android:text="5"
+        android:layout_toRightOf="@+id/btn1"
+        android:layout_alignBaseline="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#B4E4FF"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b6"
+        android:text="6"
+        android:layout_toRightOf="@+id/btn1"
+        android:layout_alignBottom="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#B4E4FF"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b7"
+        android:text="7"
+        android:layout_above="@+id/btn1"
+        android:layout_alignLeft="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#95BDFF"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/b8"
+        android:text="8"
+        android:layout_below="@+id/btn1"
+        android:layout_alignRight="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#95BDFF"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/b9"
+        android:text="9"
+        android:layout_above="@+id/btn1"
+        android:layout_toRightOf="@+id/btn1"
+        android:textSize="20dp"
+        android:backgroundTint="#93C6E7"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

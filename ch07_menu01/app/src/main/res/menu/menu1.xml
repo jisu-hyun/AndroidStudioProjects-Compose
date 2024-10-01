@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:title="red"
+        android:id="@+id/red"/>
+    <item
+        android:title="blue"
+        android:id="@+id/blue"/>
+    <item
+        android:title="green"
+        android:id="@+id/green"/>
+    <item android:title="etx">
+        <menu>
+            <item android:id="@+id/rotate"
+                android:title="rotate"/>
+            <item android:id="@+id/size"
+                android:title="size"/>
+        </menu>
+    </item>
+</menu>
