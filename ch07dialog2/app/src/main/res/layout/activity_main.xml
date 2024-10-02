@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+  <TextView
+      android:textSize="30dp"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="보고싶은 동물은 ?"     />
+  <RadioGroup
+      android:id="@+id/group"
+      android:orientation="vertical"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content">
+    <RadioButton
+        android:id="@+id/rdodog"
+        android:text="dog"
+        android:textSize="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <RadioButton
+        android:id="@+id/rdocat"
+        android:text="cat"
+        android:textSize="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+  </RadioGroup>
+  <Button
+      android:id="@+id/click"
+      android:text="click"
+      android:textSize="30dp"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"/>
+</LinearLayout>

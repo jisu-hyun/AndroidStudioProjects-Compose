@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <String-array name="colors">
+        <item>red</item>
+        <item>green</item>
+        <item>blue</item>
+    </String-array>
+    <string-array name="colors" />
+</resources>
