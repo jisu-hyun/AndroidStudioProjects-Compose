@@ -1,21 +1,29 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+#
+# NOTE
+# This repository is intentionally trimmed to the Compose template only.
+# Everything else under this folder is ignored so it won't be committed.
+#
 
-# Signing / secrets (do not commit)
+# Ignore everything by default
+*
+
+# Allow the Compose template project files
+!.gitignore
+!README.md
+!app/
+!app/**
+!gradle/
+!gradle/**
+!build.gradle.kts
+!settings.gradle.kts
+!gradle.properties
+!gradlew
+!gradlew.bat
+
+# Never commit local/secret files even if present
+local.properties
 *.jks
 *.keystore
 keystore.properties
 secrets.properties
+.DS_Store
